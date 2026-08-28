@@ -1,0 +1,12 @@
+# зависимости
+/node_modules
+
+# сборка Next.js
+/.next
+/out
+
+# прочее
+*.log
+.DS_Store
+.env*
+*.tsbuildinfo

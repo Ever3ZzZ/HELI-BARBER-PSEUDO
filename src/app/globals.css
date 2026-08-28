@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Глобальные стили, которые неудобно выражать через классы Tailwind */
+
+:root {
+  --ease-luxe: cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+body {
+  @apply bg-bg font-sans text-ink antialiased;
+}
+
+::selection {
+  background: rgba(201, 163, 92, 0.35);
+  color: #fff;
+}
+
+/* Киношная «зернистость» поверх всего сайта */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 70;
+  opacity: 0.5;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='0.05'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Masonry-сетка галереи (CSS columns) */
+.masonry {
+  columns: 3;
+  column-gap: 20px;
+}
+
+@media (max-width: 900px) {
+  .masonry {
+    columns: 2;
+    column-gap: 14px;
+  }
+}
+
+/* Уважаем настройку «меньше анимаций» у пользователя */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001s !important;
+    transition-duration: 0.001s !important;
+  }
+}
+
+/* --- Анимации карусели отзывов (Testimonial.tsx) --- */
+
+/* Плавное появление новой цитаты: снизу вверх + из прозрачности */
+@keyframes quoteIn {
+  from {
+    opacity: 0;
+    transform: translateY(26px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Заполнение полоски-прогресса на активной точке */
+@keyframes quoteProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
