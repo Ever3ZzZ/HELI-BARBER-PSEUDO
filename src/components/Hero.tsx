@@ -79,7 +79,7 @@ export function Hero() {
       {/* Фоновое фото (чуть больше экрана — запас для параллакса) */}
       <div ref={bgRef} className="absolute -inset-[6%] will-change-transform">
         <Image
-          src="/img/hero-chair.jpg"
+          src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=2200&q=90"
           alt="Klassischer Barberstuhl in edlem Ambiente"
           fill
           priority
@@ -99,14 +99,14 @@ export function Hero() {
       <div className="relative z-[3] mx-auto w-full max-w-7xl px-5 pb-14 pt-24 md:px-7 md:pb-[11svh] md:pt-0">
         <p className="mb-6 flex items-center gap-3.5 text-[12px] font-bold uppercase tracking-[0.42em] text-gold-light">
           <span className="inline-block h-px w-11 bg-gradient-to-r from-gold to-transparent" />
-          Am Marktplatz · {SITE.city}
+          Musterstraße · {SITE.city}
         </p>
 
         <h1
-          aria-label="HELI Barbershop"
+          aria-label="KLINGE & STIL Barbershop"
           className="font-serif text-[clamp(64px,12.5vw,168px)] font-semibold leading-[0.92] tracking-[0.05em]"
         >
-          <span className="block overflow-hidden py-[0.04em]">{renderLetters("HELI", 350)}</span>
+          <span className="block overflow-hidden py-[0.04em]">{renderLetters("KLINGE & STIL", 350)}</span>
           <span
             style={{ WebkitTextStroke: "1px rgba(233,213,166,0.75)" }}
             className="block overflow-hidden py-[0.04em] text-[0.42em] font-medium tracking-[0.34em] text-transparent"

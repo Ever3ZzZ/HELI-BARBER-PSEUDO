@@ -4,7 +4,7 @@ import { SectionHead, GoldWord } from "@/components/SectionHead";
 
 /** Факты под текстом — локальный типизированный массив */
 const FACTS: readonly { value: string; label: string }[] = [
-  { value: "Marktplatz", label: "Mitten in Bad Kissingen" },
+  { value: "Berlin Mitte", label: "Zentral gelegen" },
   { value: "Mo – Sa", label: "Für euch geöffnet" },
   { value: "Ohne Termin", label: "Einfach vorbeikommen" },
 ];
@@ -18,8 +18,8 @@ export function About() {
           <Reveal variant="mask">
             <div className="group relative overflow-hidden rounded-2xl shadow-[0_40px_90px_rgba(0,0,0,0.55)] ring-1 ring-gold/15">
               <Image
-                src="/img/salon.jpg"
-                alt="Der Salon von HELI Barbershop in Bad Kissingen"
+                src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?auto=format&fit=crop&w=1400&q=85"
+                alt="Stilvolles Interieur eines Barbershops"
                 width={1236}
                 height={914}
                 className="h-[380px] w-full object-cover transition-transform duration-[1400ms] ease-luxe group-hover:scale-[1.045] lg:h-[560px]"
@@ -29,7 +29,7 @@ export function About() {
                 <small className="text-[11.5px] uppercase leading-normal tracking-[0.14em] text-ink/60">
                   Eröffnet am
                   <br />
-                  Marktplatz
+                  Design-Konzept
                 </small>
               </div>
             </div>
@@ -49,9 +49,9 @@ export function About() {
             />
             <Reveal delay={120}>
               <p className="mt-6 text-[17px] text-ink/60">
-                Willkommen bei <b className="font-semibold text-ink">HELI Barbershop</b> – eurem Barbier im Herzen von
-                Bad Kissingen, direkt am Marktplatz. Seit November 2025 verbinden wir hier traditionelle Barbierkunst
-                mit modernen Schnitttechniken.
+                Willkommen bei <b className="font-semibold text-ink">KLINGE &amp; STIL</b> – einem fiktiven
+                Barbershop-Konzept im Herzen von Berlin. Hier verbinden sich traditionelle Barbierkunst und moderne
+                Schnitttechniken in einem zeitlosen Ambiente.
               </p>
             </Reveal>
             <Reveal delay={240}>

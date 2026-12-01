@@ -58,19 +58,19 @@ export function Header() {
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-5 py-4 md:px-7">
           {/* Логотип */}
-          <a href="#hero" className="z-[95] flex items-center gap-3" aria-label="HELI Barbershop – Startseite">
+          <a href="#hero" className="z-[95] flex items-center gap-3" aria-label="KLINGE & STIL – Startseite">
             <Image
-              src="/img/logo.png"
-              alt="HELI Barbershop Logo"
+              src="/img/logo.svg"
+              alt="KLINGE & STIL Logo"
               width={44}
               height={44}
               className="rounded-full shadow-[0_0_0_1px_rgba(201,163,92,0.4),0_4px_18px_rgba(0,0,0,0.5)]"
             />
             <span className="flex flex-col leading-tight">
               <span className="font-serif text-xl font-bold tracking-[0.18em]">
-                HELI<span className="text-gold">.</span>
+                KLINGE <span className="text-gold">&amp; STIL</span>
               </span>
-              <span className="text-[9.5px] uppercase tracking-[0.34em] text-ink/60">{SITE.city}</span>
+              <span className="text-[9.5px] uppercase tracking-[0.34em] text-ink/60">BARBERSHOP</span>
             </span>
           </a>
 

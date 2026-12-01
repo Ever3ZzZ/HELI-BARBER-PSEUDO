@@ -24,7 +24,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "BarberShop",
   name: SITE.name,
-  telephone: "+49 176 84459689",
+  telephone: SITE.phoneHref.replace("tel:", ""),
   address: {
     "@type": "PostalAddress",
     streetAddress: SITE.address.street,

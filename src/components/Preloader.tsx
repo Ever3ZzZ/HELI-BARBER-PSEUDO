@@ -2,10 +2,10 @@
 
 import { useEffect, useState } from "react";
 
-const LETTERS = ["H", "E", "L", "I"] as const;
+const LETTERS = ["K", "&", "S"] as const;
 
 /**
- * Прелоадер: буквы HELI всплывают, золотая линия растёт,
+ * Прелоадер: буквы K & S всплывают, золотая линия растёт,
  * затем весь экран уезжает вверх и открывает сайт.
  */
 export function Preloader() {
@@ -58,7 +58,7 @@ export function Preloader() {
           started ? "opacity-100" : "opacity-0"
         }`}
       >
-        Barbershop · Bad Kissingen
+        KLINGE &amp; STIL · BARBERSHOP
       </p>
     </div>
   );

@@ -25,13 +25,13 @@ const sans = Manrope({
 
 /* SEO-метаданные всего сайта (Next.js Metadata API) */
 export const metadata: Metadata = {
-  title: "HELI Barbershop – Bad Kissingen | Haarschnitt, Bartpflege & mehr",
+  title: "KLINGE & STIL – Demo-Barbershop | Haarschnitt, Bartpflege & mehr",
   description:
-    "HELI Barbershop am Marktplatz in Bad Kissingen. Präzise Haarschnitte, Bartpflege und Kinderhaarschnitte – mit und ohne Termin. Untere Marktstraße 2, 97688 Bad Kissingen.",
+    "KLINGE & STIL ist ein fiktives Barbershop-Design-Konzept. Präzise Haarschnitte, Bartpflege und Kinderhaarschnitte in Berlin.",
   openGraph: {
-    title: "HELI Barbershop – Bad Kissingen",
+    title: "KLINGE & STIL – Demo-Barbershop",
     description:
-      "Präzise Haarschnitte, Bartpflege und Kinderhaarschnitte am Marktplatz in Bad Kissingen. Mo–Fr 09:00–19:00 · Sa 09:00–17:00.",
+      "Fiktives Design-Konzept für einen modernen Barbershop. Mo–Fr 09:00–19:00 · Sa 09:00–17:00.",
     type: "website",
     locale: "de_DE",
     // TODO: при деплое добавить url и images с реальным доменом

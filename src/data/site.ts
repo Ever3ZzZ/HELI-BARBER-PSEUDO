@@ -18,28 +18,30 @@ export type OpeningHoursRow = {
 };
 
 export const SITE = {
-  name: "HELI Barbershop",
-  city: "Bad Kissingen",
+  name: "KLINGE & STIL",
+  city: "Berlin",
   address: {
-    street: "Untere Marktstraße 2",
-    zip: "97688",
-    city: "Bad Kissingen",
+    street: "Musterstraße 12",
+    zip: "10115",
+    city: "Berlin",
   },
-  phoneDisplay: "0176 84459689",
-  phoneHref: "tel:+4917684459689",
+  phoneDisplay: "030 12345678",
+  phoneHref: "tel:+493012345678",
+  email: "info@klinge-stil-demo.de",
+  emailHref: "mailto:info@klinge-stil-demo.de",
   /**
    * WhatsApp-ссылка с готовым сообщением.
    * Текст закодирован через encodeURIComponent:
    * «Guten Tag, ich würde gerne einen Termin vereinbaren.»
    */
   whatsappHref:
-    "https://wa.me/4917684459689?text=Guten%20Tag%2C%20ich%20w%C3%BCrde%20gerne%20einen%20Termin%20vereinbaren.",
-  instagramUrl: "https://www.instagram.com/heli_barbershop/",
-  instagramHandle: "@heli_barbershop",
+    "https://wa.me/493012345678?text=Guten%20Tag%2C%20ich%20w%C3%BCrde%20gerne%20einen%20Termin%20vereinbaren.",
+  instagramUrl: "https://www.instagram.com/klinge_stil_demo/",
+  instagramHandle: "@klinge_stil_demo",
   mapsDirectionsUrl:
-    "https://www.google.com/maps/dir/?api=1&destination=Untere+Marktstra%C3%9Fe+2%2C+97688+Bad+Kissingen",
+    "https://www.google.com/maps/dir/?api=1&destination=Musterstra%C3%9Fe+12%2C+10115+Berlin",
   mapsEmbedUrl:
-    "https://www.google.com/maps?q=Untere+Marktstra%C3%9Fe+2,+97688+Bad+Kissingen&z=17&output=embed",
+    "https://www.google.com/maps?q=Musterstra%C3%9Fe+12,+10115+Berlin&z=17&output=embed",
 } as const;
 
 export const OPENING_HOURS: readonly OpeningHoursRow[] = [
@@ -48,8 +50,8 @@ export const OPENING_HOURS: readonly OpeningHoursRow[] = [
   { label: "Sonntag", value: "Geschlossen", days: [0], closed: true },
 ];
 
-/** Отзыв — реальная цитата клиента из Facebook */
+/** Нейтральный демонстрационный отзыв */
 export const TESTIMONIAL = {
-  text: "Bin sehr zufrieden gewesen. Service und Freundlichkeit super. Immer wieder gerne – sehr zu empfehlen.",
-  source: "Facebook",
+  text: "Sorgfältige Beratung, angenehme Atmosphäre und ein Ergebnis, das genau zu mir passt.",
+  source: "Demo-Bewertung",
 } as const;

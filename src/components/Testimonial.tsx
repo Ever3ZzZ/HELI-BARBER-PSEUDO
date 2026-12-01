@@ -12,9 +12,7 @@ type Review = {
 };
 
 /**
- * Отзывы. Первый — реальная цитата из src/data/site.ts,
- * остальные — временные (placeholder), замените на настоящие,
- * когда появятся отзывы из Google/Facebook.
+ * Отзывы для демонстрационного проекта.
  */
 const REVIEWS: Review[] = [
   {
@@ -23,18 +21,18 @@ const REVIEWS: Review[] = [
     meta: TESTIMONIAL.source,
   },
   {
-    text: "Endlich ein Barbier in Bad Kissingen, der einen Fade wirklich sauber schneidet. Man merkt die Liebe zum Detail – ich gehe nirgendwo anders mehr hin.",
-    author: "Lukas M.",
-    meta: "Stammkunde",
+    text: "Der Fade sitzt, die Beratung ist entspannt und die Atmosphäre stimmt von Anfang an.",
+    author: "Max M.",
+    meta: "Demo-Stimme",
   },
   {
-    text: "Termin pünktlich, Beratung ehrlich, Ergebnis perfekt. Dazu eine entspannte Atmosphäre direkt am Marktplatz – besser geht es nicht.",
-    author: "Daniel K.",
+    text: "Pünktlich, ehrlich beraten und bis ins Detail sauber gearbeitet – genau so soll ein Besuch beim Barbier sein.",
+    author: "David K.",
     meta: "Haarschnitt & Bart",
   },
   {
     text: "Mein Sohn hatte seinen ersten Haarschnitt und hat sich sofort wohlgefühlt. Geduldig, freundlich – und das Ergebnis war top.",
-    author: "Familie Sommer",
+    author: "Familie Berger",
     meta: "Kinderhaarschnitt",
   },
   {

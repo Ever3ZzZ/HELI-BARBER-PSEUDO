@@ -13,7 +13,7 @@ export function Contact() {
           eyebrow="06 — Kontakt"
           title={
             <>
-              Besucht uns am <GoldWord>Marktplatz.</GoldWord>
+              Besucht uns in der <GoldWord>Musterstraße.</GoldWord>
             </>
           }
         />
@@ -64,7 +64,7 @@ export function Contact() {
                 <a href={SITE.phoneHref} className="font-semibold text-gold-light hover:underline">
                   {SITE.phoneDisplay}
                 </a>{" "}
-                · {SITE.instagramHandle}
+                · <a href={SITE.emailHref} className="font-semibold text-gold-light hover:underline">{SITE.email}</a> · {SITE.instagramHandle}
               </p>
             </Reveal>
           </div>
@@ -74,7 +74,7 @@ export function Contact() {
             <div className="group h-[420px] overflow-hidden rounded-2xl ring-1 ring-gold/15 lg:h-full lg:min-h-[540px]">
               <iframe
                 src={SITE.mapsEmbedUrl}
-                title="HELI Barbershop auf Google Maps"
+                title="KLINGE & STIL auf Google Maps"
                 loading="lazy"
                 allowFullScreen
                 referrerPolicy="no-referrer-when-downgrade"

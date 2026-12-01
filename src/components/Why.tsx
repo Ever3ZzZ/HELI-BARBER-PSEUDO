@@ -27,7 +27,7 @@ const FEATURES: readonly Feature[] = [
   {
     icon: "\u25c8",
     title: "Zentrale Lage",
-    text: "Direkt am Marktplatz von Bad Kissingen – perfekt erreichbar, mitten im Herzen der Stadt.",
+    text: "Zentral in Berlin gelegen – perfekt erreichbar und mitten im Leben der Stadt.",
   },
   {
     icon: "\u23f1",
@@ -47,7 +47,7 @@ export function Why() {
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_50%_45%_at_15%_100%,rgba(201,163,92,0.06),transparent)]" />
       <div className="relative mx-auto max-w-7xl px-5 md:px-7">
         <SectionHead
-          eyebrow="04 — Warum HELI"
+          eyebrow="04 — Warum KLINGE & STIL"
           title={
             <>
               Mehr als nur

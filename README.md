@@ -1,6 +1,6 @@
-# HELI Barbershop — сайт на Next.js + TypeScript + Tailwind
+# KLINGE & STIL — демо-шаблон на Next.js + TypeScript + Tailwind
 
-Премиальный одностраничный сайт для HELI Barbershop (Bad Kissingen).
+Премиальный одностраничный демо-сайт для вымышленного барбершопа KLINGE & STIL (Berlin).
 Весь контент сайта — на немецком, комментарии в коде и эта инструкция — на русском.
 
 ---
@@ -23,9 +23,9 @@ npm run start    # запуск собранной версии
 ## 2. Структура проекта
 
 ```
-heli-barbershop/
+klinge-stil-demo/
 ├─ public/
-│  └─ img/                  # все фото (p01.jpg … p18.jpg) и логотип
+│  └─ img/                  # нейтральный SVG-логотип
 ├─ src/
 │  ├─ app/
 │  │  ├─ layout.tsx         # обёртка всех страниц: шрифты, <html lang="de">, SEO
@@ -39,7 +39,7 @@ heli-barbershop/
 │  ├─ hooks/
 │  │  └─ useInView.ts       # хук «элемент появился на экране» для анимаций
 │  └─ components/           # секции и UI-элементы
-│     ├─ Preloader.tsx      # заставка HELI при загрузке
+│     ├─ Preloader.tsx      # заставка KLINGE & STIL при загрузке
 │     ├─ Header.tsx         # шапка + мобильное меню
 │     ├─ Hero.tsx           # первый экран (буквы, параллакс, частицы)
 │     ├─ Marquee.tsx        # бегущая строка
@@ -47,7 +47,7 @@ heli-barbershop/
 │     ├─ Prices.tsx         # «Цены» (данные берёт из data/prices.ts)
 │     ├─ Gallery.tsx        # галерея с фильтрами
 │     ├─ Lightbox.tsx       # полноэкранный просмотр фото
-│     ├─ Why.tsx            # «Почему HELI»
+│     ├─ Why.tsx            # «Почему KLINGE & STIL»
 │     ├─ Testimonial.tsx    # отзыв
 │     ├─ Contact.tsx        # контакты + карта
 │     ├─ HoursTable.tsx     # часы работы с подсветкой «сегодня»
@@ -64,16 +64,16 @@ heli-barbershop/
 |---|---|
 | Цена или новая услуга | `src/data/prices.ts` |
 | Телефон / адрес / часы | `src/data/site.ts` |
-| Добавить фото в галерею | положить файл в `public/img/` + добавить строку в `src/data/gallery.ts` |
+| Добавить фото в галерею | добавить Unsplash URL в `src/data/gallery.ts` |
 | Цвета / шрифты | `tailwind.config.ts` |
 | Тексты секций | соответствующий компонент в `src/components/` |
 | SEO (title, description) | `src/app/layout.tsx` |
 
-Пример — добавить фото `p19.jpg` (размер 800×1000):
+Пример — добавить фото из Unsplash (размер 800×1000):
 
 ```ts
 // src/data/gallery.ts — добавить в массив GALLERY:
-{ src: "/img/p19.jpg", title: "Neuer Schnitt", category: "modern", width: 800, height: 1000 },
+{ src: "https://images.unsplash.com/photo-…?auto=format&fit=crop&w=800&q=85", title: "Neuer Schnitt", category: "modern", width: 800, height: 1000 },
 ```
 
 ---
@@ -86,13 +86,13 @@ TypeScript = тот же JavaScript + типы. Весь ваш JS-код — в
 ### 3.1. Базовые аннотации
 
 ```ts
-const name: string = "HELI";   // тип после двоеточия
+const name: string = "KLINGE & STIL";   // тип после двоеточия
 const price: number = 20;
 const open: boolean = true;
 const tags: string[] = ["fade", "crop"];  // массив строк
 
 // Обычно тип писать НЕ нужно — TS выводит его сам:
-const city = "Bad Kissingen"; // TS уже знает, что это string
+const city = "Berlin"; // TS уже знает, что это string
 ```
 
 ### 3.2. Описание формы объекта: `type` и `interface`
@@ -218,10 +218,10 @@ first(["a", "b"]);      // T = string
 
 ```ts
 export const SITE = {
-  phoneDisplay: "0176 84459689",
+  phoneDisplay: "030 12345678",
 } as const;
 // Без as const: тип поля — string (любая строка).
-// С as const: тип — ровно "0176 84459689", и объект нельзя менять.
+// С as const: тип — ровно "030 12345678", и объект нельзя менять.
 
 const items: readonly string[] = ["a", "b"];
 items.push("c"); // ❌ массив только для чтения
